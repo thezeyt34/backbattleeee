@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Kunlik Reja Bot - Mini App</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <!-- Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header>
+            <div class="logo">
+                <i class='bx bx-bot'></i>
+                <span>RejaKun</span>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>Kunlik rejalaringizni <span class="highlight">aqlli</span> boshqaring</h1>
+            <p>Kunlik Reja Bot - bu sizning shaxsiy yordamchingiz. Vazifalarni belgilang, eslatmalar oling va ob-havodan xabardor bo'ling.</p>
+            <button class="btn-primary" id="openBotBtn">Botni ochish <i class='bx bx-right-arrow-alt'></i></button>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features">
+            <h2>Nima uchun biz?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="icon-wrapper"><i class='bx bx-task'></i></div>
+                    <h3>Vazifalar</h3>
+                    <p>Kunlik rejalaringizni oson va qulay tarzda boshqaring.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-wrapper"><i class='bx bx-brain'></i></div>
+                    <h3>Gemini AI</h3>
+                    <p>Sun'iy intellekt yordamida savollaringizga javob oling.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-wrapper"><i class='bx bx-cloud'></i></div>
+                    <h3>Ob-havo</h3>
+                    <p>Har kungi ob-havo haqida aniq ma'lumotlar.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-wrapper"><i class='bx bx-bell'></i></div>
+                    <h3>Eslatmalar</h3>
+                    <p>Hech narsani unutmang, biz sizga eslatib turamiz.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map Section -->
+        <section class="map-section">
+            <h2>Manzilni belgilang</h2>
+            <p>Xaritadan o'zingizga kerakli joylashuvni tanlang.</p>
+            
+            <div class="map-container">
+                <div id="map"></div>
+                
+                <div class="location-info" id="locationInfo" style="display: none;">
+                    <div class="info-header">
+                        <i class='bx bx-map-pin'></i>
+                        <h3>Tanlangan manzil</h3>
+                    </div>
+                    <div class="info-content">
+                        <p class="address" id="addressText">Manzil aniqlanmoqda...</p>
+                        <p class="coordinates" id="coordText">Lat: -, Lng: -</p>
+                    </div>
+                    <button class="btn-secondary" id="confirmLocationBtn">Shu manzilni tasdiqlash</button>
+                </div>
+            </div>
+        </section>
+        
+        <footer>
+            <p>&copy; 2026 Kunlik Reja Bot. Barcha huquqlar himoyalangan.</p>
+        </footer>
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
